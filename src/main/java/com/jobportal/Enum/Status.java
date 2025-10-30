@@ -1,0 +1,6 @@
+package com.jobportal.Enum;
+
+public enum Status {
+	RESUME_VIEWED, SHORTLISTED, RECRUITER_CONTACTED_BY_EMAIL, HIRED, NOT_SHORTLISTED, REJECTED
+
+}
